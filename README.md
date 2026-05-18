@@ -1,0 +1,2 @@
+# PathFinderAI
+Multi-Stage Machine Learning Predictive Placement and Salary Analytics Engine.  PathFinder AI is a full-stack predictive web application designed to forecast academic graduate outcomes, recommend tailored career positions, and estimate starting salary variables. The engine integrates a React/Vite/TypeScript frontend with an active Python Flask API backend running synchronized scikit-learn models.
